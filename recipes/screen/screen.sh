@@ -1,9 +1,9 @@
 rname="screen"
-rver="5.0.2"
+rver="5.0.3"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://ftp.gnu.org/gnu/screen/${rfile}"
-rsha256="ca9a2c7e240919bc7ac12124593ae4529bb4eb5f7349d8857829b7e3f0b3b332"
+rsha256="941c98ffecdca4bff4bbd1cd6f08fbd18967353affc46521040a999dafbd39a2"
 rreqs="make netbsdcurses sed"
 
 . "${cwrecipe}/common.sh"
