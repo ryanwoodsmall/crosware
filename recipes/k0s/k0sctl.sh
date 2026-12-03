@@ -1,5 +1,5 @@
 rname="k0sctl"
-rver="0.31.3"
+rver="0.34.0"
 rdir="${rname}-${rver}"
 rfile=""
 rreqs=""
