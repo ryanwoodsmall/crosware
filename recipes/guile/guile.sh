@@ -1,9 +1,9 @@
 rname="guile"
-rver="3.0.11"
+rver="3.0.12"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://ftp.gnu.org/gnu/guile/${rfile}"
-rsha256="3c9c16972a73bb792752f2e4f1cce7212d7638d5494b5f7e8e19f3819dbf3a19"
+rsha256="7b3cc6a18ebbf29b8e0ca6265a0353ee92c42f52ce8fc9648bfc94cb8d99ae2a"
 rreqs="make sed gawk gmp libtool slibtool pkgconfig libffi gc readline ncurses libunistring"
 
 . "${cwrecipe}/common.sh"
