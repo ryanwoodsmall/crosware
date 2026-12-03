@@ -1,9 +1,9 @@
 rname="goyq"
-rver="4.54.2"
+rver="4.54.3"
 rdir="${rname#go}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/mikefarah/yq/archive/refs/tags/${rfile}"
-rsha256="13391403bb284452e102a532037c1ce5f5cd9d2a45f3e70521e810d5c32afe46"
+rsha256="93143d49b2a3bd6cb723477f585366b29f70c636af4653191d61b49b0c47de7f"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
