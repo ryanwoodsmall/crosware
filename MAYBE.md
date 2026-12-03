@@ -123,6 +123,7 @@ wc -l /tmp/astbuild.out
   - ```./bootstrap.sh --prefix=${ridir} --without-icu ; ./b2 --prefix=${ridir} --layout=system -q link=static install```
   - it's like a 100MB tgz, 700MB extracted, 900MB during build, 190MB installed
   - yikes
+- bootc (https://github.com/bootc-dev/bootc and https://bootc.dev/bootc - bootable/updateable OS containers)
 - bootterm (https://github.com/wtarreau/bootterm - small user-friendly serial client/terminal emulator)
 - boson (https://git.sr.ht/~bl4ckb0ne/boson - meson implementation, predates muon)
 - botan (https://github.com/randombit/botan)
