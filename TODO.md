@@ -172,6 +172,7 @@
     - multiple components need upgrading
     - probably need lib and compiler upgrades too...
   - gnutls - needs upgrade, with nettle, gmp, ...
+  - guile - 3.0.12 breaks w/slibtool
   - habitat - 2, but, no? maybe just remove it? probably yes
   - libcapng - autotools necessary for 0.9.x
   - libgcrypt - openssl 3, gnutls coexistence?
