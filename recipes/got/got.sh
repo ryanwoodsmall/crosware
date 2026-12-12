@@ -25,11 +25,11 @@
 #   got send
 #
 rname="got"
-rver="0.130.1"
+rver="0.131"
 rdir="${rname}-portable-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://gameoftrees.org/releases/portable/${rfile}"
-rsha256="43c5fba2f3791e3cef202803baa819fd29c53c4ba1f89f90582e06c6a443beb4"
+rsha256="7c0cde4201feaa398d1e9bf8a8bb697bb39b2dfba05a317d9fae20f1b19b51f1"
 rreqs="libressl"
 
 . "${cwrecipe}/got/got.sh.common"

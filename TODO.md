@@ -1,5 +1,12 @@
 # TODO
 
+- 202612xx
+  - got
+    - gameoftrees moved a bunch of stuff to SHA-256
+    - this broke my crosware-source-mirror mirror
+    - add an automated job (gitlab?) to mirror got-portable
+    - fast-export/fast-import into a SHA-1 repo and push
+
 - 202611xx
   - `r...{{arch,}files,{arch,}shasums}` recipe hashes
     - hashes for multiple files
