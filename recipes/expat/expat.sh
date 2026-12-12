@@ -1,9 +1,9 @@
 rname="expat"
-rver="2.10.0"
+rver="2.11.0"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://github.com/libexpat/libexpat/releases/download/R_${rver//./_}/${rfile}"
-rsha256="5466a341f9c692ef7a958a6881311be597f8e1ce345984cf78414f54793dea4c"
+rsha256="b3e3fcbb629e4d357a9cc0af5b146b85959bcf1cefe87e529d2c0a9234be737f"
 rreqs="make"
 
 . "${cwrecipe}/common.sh"
