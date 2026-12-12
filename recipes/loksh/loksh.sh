@@ -9,11 +9,11 @@
 # XXX   - keep this as lokshsmall, add ncurses w/regular muon+pkgconf back in as loksh
 #
 rname="loksh"
-rver="7.9"
+rver="8.0"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.xz"
 rurl="https://github.com/dimkr/${rname}/releases/download/${rver}/${rfile}"
-rsha256="9cd50a5d5023c1886ef70dfe7334cebec4f4c6a9548f15d01a04732038e9ac0f"
+rsha256="7478737d66ca8723bb63d224c7af775faff201b1dc8b80fb2a7e89eddb5f823e"
 rreqs="samurai muonminimal bashtiny busybox"
 rprof="${cwetcprofd}/zz_${rname}.sh"
 
