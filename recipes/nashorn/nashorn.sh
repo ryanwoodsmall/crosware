@@ -58,8 +58,10 @@ function cwmakeinstall_${rname}() {
   local b=\$(cwidir_${rname})/bin/${rname}
   echo -n > \${b}
   echo '#!/usr/bin/env bash' >> \${b}
-  echo 'rlwrap -C ${rname} java -classpath \$(find ${rtdir}/current/lib/ -type f | grep jar\$ | paste -s -d: -) org.openjdk.nashorn.tools.Shell \"\${@}\"' >> \${b}
+  echo '${cwsw}/rlwrap/current/bin/rlwrap -C ${rname} java -classpath \$(find ${rtdir}/current/lib/ -type f | grep jar\$ | paste -s -d: -) org.openjdk.nashorn.tools.Shell \"\${@}\"' >> \${b}
   chmod 755 \${b}
+  ln -s ${rname} \"\$(cwidir_${rname})/bin/${rname}-jjs\"
+  ln -s ${rname} \"\$(cwidir_${rname})/bin/jjs\"
   unset b
 }
 "

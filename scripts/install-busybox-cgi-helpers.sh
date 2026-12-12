@@ -120,35 +120,28 @@ jvmjs+=( 'print(JSON.stringify(e));' )
 #   java.lang.System.getProperties().keySet().toArray().sort().forEach((k) => (e[`JAVA_PROPERTIES`][k] = java.lang.System.getProperty(k)));
 #   print(JSON.stringify(e));
 
-# env.nashorn - nashorn javascript on java jvm
+# env.nashorn - nashorn js on java jvm
 # XXX - nashorn has an '$ENV' object in scripting mode; should be same as java.lang.System.getenv()
-# XXX - add "-Dnashorn.args=--language=es6" to _JAVA_OPTIONS
-: ${JAVA_HOME:=""}
-if [ ! -z "${JAVA_HOME}" ] ; then
-  scriptecho "installing ${cgidir}/env.nashorn"
-  cat >env.nashorn<<EOF
+scriptecho "installing ${cgidir}/env.nashorn"
+cat >env.nashorn<<EOF
 #!/usr/bin/env bash
 export _JAVA_OPTIONS='-Djava.io.tmpdir=/usr/local/crosware/tmp -Djava.awt.headless=true -XX:-UsePerfData'
 {
 $(for k in ${!jvmjs[@]} ; do printf '%s\n' "${jvmjs[${k}]}" | sed "s,^,  echo ',g;s,$,',g" ; done)
-} | ${JAVA_HOME}/bin/java -classpath "\$(find ${cwsw}/nashorn/current/lib/ -type f | grep jar\$ | paste -s -d: -)" org.openjdk.nashorn.tools.Shell -scripting - 2>/dev/null
+} | "${cwsw}/nashorn/current/bin/nashorn" --language=es6 -scripting -- 2>/dev/null
 EOF
-  chmod 755 env.nashorn
-fi
+chmod 755 env.nashorn
 
 # env.rhino - rhino js on java jvm
-: ${JAVA_HOME:=""}
-if [ ! -z "${JAVA_HOME}" ] ; then
-  scriptecho "installing ${cgidir}/env.rhino"
-  cat >env.rhino<<EOF
+scriptecho "installing ${cgidir}/env.rhino"
+cat >env.rhino<<EOF
 #!/usr/bin/env bash
 export _JAVA_OPTIONS='-Djava.io.tmpdir=/usr/local/crosware/tmp -Djava.awt.headless=true -XX:-UsePerfData'
-${JAVA_HOME}/bin/java -jar "/usr/local/crosware/software/rhino/current/rhino.jar" -e '
+"${cwsw}/rhino/current/bin/rhino" -version 200 -e '
 $(for k in ${!jvmjs[@]} ; do printf '%s\n' "${jvmjs[${k}]}" ; done)
 ' 2>/dev/null
 EOF
-  chmod 755 env.rhino
-fi
+chmod 755 env.rhino
 
 # tar.cgi serves a .tar of common git files, new/updated recipes, etc.
 scriptecho "installing ${cgidir}/tar.cgi"
