@@ -1,9 +1,9 @@
 rname="goawk"
-rver="1.32.0"
+rver="1.33.0"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/benhoyt/goawk/archive/refs/tags/${rfile}"
-rsha256="5425248c199bf506987af0deff9109bbdeecfb723f11b30c712c54a10b78f1a9"
+rsha256="94238a0fe644904c986657dc4710ecbdc7ea22339361dede2477c95d45ec211a"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
