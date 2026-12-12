@@ -1,9 +1,9 @@
 rname="jruby"
-rver="10.1.3.0"
+rver="10.1.3.1"
 rdir="${rname}-${rver}"
 rfile="${rname}-dist-${rver}-bin.tar.gz"
 rurl="https://repo1.maven.org/maven2/org/jruby/jruby-dist/${rver}/${rfile}"
-rsha256="3d76fe1fce6aa9f56fd7efb1015a9db95a0aa6f95fe9ec868f9e75d9ddc1871c"
+rsha256="4da206f15b041475e50ba738b8ee1b15ea3808c4944a4bfe905f991ee88f1b02"
 rprof="${cwetcprofd}/zz_${rname}.sh"
 rreqs=""
 
