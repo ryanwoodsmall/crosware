@@ -1,3 +1,6 @@
+#
+# XXX - windows guest agents?
+#
 rname="lima"
 rver="2.3.1"
 rdir="${rname}-${rver}"
