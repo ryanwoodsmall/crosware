@@ -6,6 +6,7 @@
     - this broke my crosware-source-mirror mirror
     - add an automated job (gitlab?) to mirror got-portable
     - fast-export/fast-import into a SHA-1 repo and push
+  - zstd - 1.6.x
 
 - 202611xx
   - `r...{{arch,}files,{arch,}shasums}` recipe hashes
