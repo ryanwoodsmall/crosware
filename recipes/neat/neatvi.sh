@@ -1,9 +1,9 @@
 rname="neatvi"
-rver="20"
+rver="21"
 rdir="${rname}-${rver}"
 rfile="${rver}.tar.gz"
 rurl="https://github.com/aligrudi/neatvi/archive/refs/tags/${rfile}"
-rsha256="e1d9a89d770aa5bb60da472be1a526eb1d99be9267c4d6067fc625f10efc8fe5"
+rsha256="1b5028d5ef8804871b7af459875a7b8043e96a6496b3943e7cc55fc5b3c0cdf4"
 rreqs="bootstrapmake"
 
 . "${cwrecipe}/common.sh"
