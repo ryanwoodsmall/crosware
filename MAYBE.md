@@ -45,6 +45,7 @@ some notes, experiments, etc. as well.
 - ansi (https://github.com/fidian/ansi - ansi color codes/tables in bash)
 - ansibench (https://github.com/nfinit/ansibench - nice set of c-based benchmarks)
 - ansicurses (https://github.com/byllgrim/ansicurses)
+- apptainer (https://github.com/apptainer/apptainer and https://apptainer.org - former singuarlity, lima/colima?)
 - arachsys stuff (https://arachsys.github.io/)
   - containers (https://github.com/arachsys/containers - small containers with linux namespaces)
   - init (https://github.com/arachsys/init - bsd-ish init with a lot of nice utils - uevent, syslog, etc.)
