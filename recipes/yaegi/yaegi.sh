@@ -2,11 +2,11 @@
 # XXX - needs to be rebuilt after go is updated!
 #
 rname="yaegi"
-rver="0.16.3"
+rver="2.0.1"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/traefik/${rname}/archive/refs/tags/${rfile}"
-rsha256="1fca3442639e2f25fffc6d6cf104dd33a9c0951d32bf8b958ed6e2e979d32d1d"
+rsha256="5ddd97fa64f9135f2741d2177f07e6ca8a7a52b01413c3ffd3199c27b7a2b64a"
 rreqs="go cacertificates"
 
 . "${cwrecipe}/common.sh"
