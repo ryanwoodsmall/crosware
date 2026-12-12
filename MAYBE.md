@@ -231,6 +231,9 @@ wc -l /tmp/astbuild.out
 - cembed (https://github.com/rxi/cembed - embed files in a c header - useful for tinyscheme/minischeme library in single binary???)
 - cepl (https://github.com/alyptik/cepl)
 - certik (https://github.com/opencoff/certik - tls client/server pki tools in go, from the go-tunnel author)
+- cert-manager (https://github.com/cert-manager/cert-manager and https://cert-manager.io - let's encrypt, vault, etc. for k8s)
+  - cmctl (https://github.com/cert-manager/cmctl - control program)
+  - klone (https://github.com/cert-manager/klone - subidrectory git cloner?)
 - certspotter (https://github.com/SSLMate/certspotter - monitor letsencrypt/certificate transparency/etc. for changes)
 - certviewer (https://github.com/cortiz/certview - certificate, including remote, viewer in go, with text/yaml/json/... output)
 - certstrap (https://github.com/square/certstrap - simple CA bootstrap in go!)
@@ -246,16 +249,29 @@ wc -l /tmp/astbuild.out
 - cfssl (https://github.com/cloudflare/cfssl - cloudflare tls swiss army knife)
 - cgpt (google source only?)
 - claudb (https://github.com/tonivade/claudb - redis implementation in java)
+- cloud-hypervisor (https://github.com/cloud-hypervisor/cloud-hypervisor and https://www.cloudhypervisor.org - small vm host)
+- cni (https://github.com/containernetworking/cni and https://www.cni.dev - cloud network interface)
+  - plugins (https://github.com/containernetworking/plugins - standard plugin set)
 - cntlm (https://github.com/versat/cntlm - ntlm auth proxy)
 - cmark (commonmark markddown - https://github.com/commonmark/cmark)
   - cmark-gfm (github fork - https://github.com/github/cmark-gfm)
 - cocker (https://github.com/calvinwilliams/cocker - small container engine in c)
 - connect/connect-proxy (https://github.com/jjkeijser/connect-proxy/ and https://src.fedoraproject.org/rpms/connect-proxy/tree/rawhide - small openssl http/https/socks proxy)
+- containerd (https://github.com/containerd/containerd and https://containerd.io)
+  - cri-tools (https://github.com/kubernetes-sigs/cri-tools - container runtime interface tools)
+  - nerdctl (https://github.com/containerd/nerdctl - docker compat cli for raw containerd)
+  - nerdbox (https://github.com/containerd/nerdbox - containerd shim to run container procs in a vm)
+  - runc (https://github.com/opencontainers/runc - oci cli tool)
+  - runwasi (https://github.com/containerd/runwasi - wasm for containerd, rust)
+  - umoci (https://github.com/opencontainers/umoci and https://umo.ci - oci image modifier)
 - conty (https://github.com/Kron4ek/Conty - shell containerizer, needs fuse2/3, coreutils, tar (gnu?), gzip (gnu?), bash)
 - cowsql (https://github.com/cowsql/cowsql - requires/extends sqlite, uses libuv, forked from dqlite)
   - raft (https://github.com/cowsql/raft - raft protocol implementation for cowsql, can use libuv and lz4)
 - cpplint (https://github.com/google/styleguide and https://github.com/cpplint/cpplint)
 - cpu - look at using with troglobit mdnsd!
+- cri-o (https://github.com/cri-o/cri-o and https://cri-o.io - oci runtime for k8s)
+  - crio-credential-provider (https://github.com/cri-o/crio-credential-provider)
+- criu (https://github.com/checkpoint-restore/criu - checkpoint/restore in userspace)
 - croc (https://github.com/schollz/croc and https://schollz.com/blog/croc6/ - point-to-point filesharing, with a relay)
 - cronolog (https://github.com/fordmason/cronolog)
   - maybe a fork? (https://github.com/pbiering/cronolog seems active)
@@ -279,6 +295,7 @@ wc -l /tmp/astbuild.out
 - davix (https://github.com/cern-fts/davix - c++ (cmake, libxml2, openssl) webdav/s3 client?)
 - defguard (https://defguard.net and https://github.com/DefGuard/defguard - wireguard, id, etc. vpn/mgmt, rust)
 - dehydrated (https://github.com/dehydrated-io/dehydrated - shell acme/letsencrypt client)
+- dex (https://github.com/dexidp/dex and https://dexidp.io - oidc idp, go)
 - dinit (https://github.com/davmac314/dinit - init and service monitor)
 - diod (https://github.com/chaos/diod - 9p fileserver)
   - `attr/xattr.h` -> `sys/xattr.h` - fix multiple files
@@ -290,6 +307,7 @@ wc -l /tmp/astbuild.out
     - libcap - might be optional?
   - munge (below) for authentication support?
 - discount (markdown - https://github.com/Orc/discount)
+- distribution (registry) (https://github.com/distribution/distribution and https://distribution.github.io/distribution - the docker registry)
 - dnscrypt-proxy (https://github.com/DNSCrypt/dnscrypt-proxy - doh in go)
 - dnscrypt-wrapper (https://github.com/cofyc/dnscrypt-wrapper - libbsd+libsodium+libevent dnscrypt wrapper/proxy, use with unbound?)
 - doas
@@ -328,6 +346,7 @@ wc -l /tmp/astbuild.out
 - fcgiwrap (https://github.com/gnosek/fcgiwrap - standard cgi to fcgi socket wrapper, useful with nginx?)
 - felinks (https://github.com/rkd77/elinks - up-to-date fork of elinks)
 - ferretdb (https://github.com/FerretDB/FerretDB and https://www.ferretdb.com - mongodb-alike with postgresql/sqlite support, go)
+  - uses documentdb? (https://documentdb.io and https://github.com/documentdb/documentdb)
 - firecracker (https://github.com/firecracker-microvm/firecracker - rust, but there are static bins for aarch64/x86_64)
   - firectl (https://github.com/firecracker-microvm/firectl - firecracker vm control, go)
   - firecracker-containerd (https://github.com/firecracker-microvm/firecracker-containerd)
@@ -367,6 +386,7 @@ wc -l /tmp/astbuild.out
 - gh-dash (https://github.com/dlvhdr/gh-dash - github cli dashboard w/gh)
 - git-crypt (https://github.com/AGWA/git-crypt)
 - gitern (https://github.com/huumn/gitern - ssh key based multitenant git host)
+- gitproxy (https://git-proxy.finos.org and https://github.com/finos/git-proxy - git push policies/protections)
 - glow (https://github.com/charmbracelet/glow - terminal markdown renderer in go)
 - gmifs (https://github.com/n0x1m/gmifs - gemini static server/filesystem in go)
 - gmni (https://sr.ht/~sircmpwn/gmni/ and https://git.sr.ht/~sircmpwn/gmni - gemini client)
@@ -406,7 +426,12 @@ wc -l /tmp/astbuild.out
 - gss (https://www.gnu.org/software/gss/)
 - gvisor (https://github.com/google/gvisor and https://gvisor.dev - container application kernel, uses bazel+docker to build?)
 - gwsocket (https://github.com/allinurl/gwsocket - standalone websocket server in c)
+- harbor (https://goharbor.io and https://github.com/goharbor/harbor - oci registry)
+- hashicorp
+  - nomad (https://github.com/hashicorp/nomad and https://www.nomadproject.io - orchestrator)
+  - replacements for terraform (opentofu) and vault (openbao)
 - hcl2json (https://github.com/tmccombs/hcl2json - does what it says on the tin)
+- headlamp (https://github.com/kubernetes-sigs/headlamp and https://headlamp.dev - k8s ui)
 - heirloom-ng (https://github.com/Projeto-Pindorama/heirloom-ng - updated heirloom utils with a flatter installation)
 - hittpd (https://github.com/leahneukirchen/hittpd - small http server with http-parser library)
 - hoedown (markdown lib - https://github.com/hoedown/hoedown)
@@ -436,6 +461,7 @@ wc -l /tmp/astbuild.out
   - pen (http://siag.nu/pen/)
   - pound (https://www.apsis.ch/pound.html)
     - cmake, NO!
+- hyperlight (https://hyperlight.org and https://github.com/hyperlight-dev/hyperlight - vmm for micro vms with fast startup, rust)
 - ibara's good portable/bsd stuff
   - libterminfo (https://github.com/ibara/libterminfo - standalone terminfo, netbsdcurses-style)
   - m4 (https://github.com/ibara/m4)
@@ -472,6 +498,7 @@ wc -l /tmp/astbuild.out
   - build with something like ```make CFLAGS="-I${cwsw}/zlib/current/include -D__GLIBC__=1" LDFLAGS="-L${cwsw}/zlib/current/lib -lz -static" CPPFLAGS= SHELL='bash -x'```
   - musl static build errors out with ```iodined: open_tun: Failed to open tunneling device: No such file or directory```?
 - ip2unix (https://github.com/nixcloud/ip2unix - turn ip socket into unix socket... c++)
+- janssen (https://github.com/JanssenProject/jans - OIDC + IAM)
 - java stuff
   - alpine openjdk? 11? 8?
   - antlr
@@ -535,6 +562,7 @@ wc -l /tmp/astbuild.out
   - dukluv (https://github.com/creationix/dukluv - libuv+duktape)
   - engine262 (https://github.com/engine262/engine262 - js in js)
   - escargot (https://github.com/Samsung/escargot)
+  - esprima (https://github.com/jquery/esprima and https://esprima.org - ecmascript parsing tools)
   - espruino (https://github.com/espruino/Espruino - pi build?)
     - espruintools (https://github.com/espruino/EspruinoTools)
   - esvu (https://github.com/devsnek/esvu)
@@ -627,7 +655,9 @@ wc -l /tmp/astbuild.out
   - linux-builder (https://github.com/osresearch/linux-builder - used to create a minimal vm image?)
 - just (https://github.com/just-js/just - small javascript runtime, uses v8 and appears to be a lot of binaries :\)
 - k3d (https://github.com/rancher/k3d and https://k3d.io - k3s in docker)
+- k9s (https://github.com/derailed/k9s and https://k9scli.io - k8s cli/text ui)
 - kakoune (http://kakoune.org/ and https://github.com/mawww/kakoune)
+- kata (https://github.com/kata-containers/kata-containers and https://katacontainers.io - container in vm)
 - kerberos
   - heimdal
     - for static musl libraries, **heimdal** likely needs to be built with:
@@ -642,16 +672,21 @@ wc -l /tmp/astbuild.out
     - see: http://lists.busybox.net/pipermail/buildroot/2017-July/198737.html
   - mit
   - shishi (https://www.gnu.org/software/shishi/)
+- keycloak (https://github.com/keycloak/keycloak and https://www.keycloak.org - open source IAM, java)
 - keyutils (http://people.redhat.com/~dhowells/keyutils/)
 - kine (https://github.com/k3s-io/kine - "kine is not etcd" - etcd api to rdbms w/sqlite, mysql, postgres, dqlite)
 - kineto (https://sr.ht/~sircmpwn/kineto/ and https://git.sr.ht/~sircmpwn/kineto - gemini to http gateway/proxy)
 - klipse (https://github.com/viebel/klipse - js-based multi-language code snippet evaluation framework)
+- knative (https://github.com/knative and https://knative.dev - serving, functions, eventing, ...)
 - knot
   - knot-dns (https://www.knot-dns.cz - authoritative dns)
     - muacme (https://github.com/jirutka/muacme - uacme wrapper with busybox/openrc/openssl/libressl/wget/knot knsupdate/kdig)
   - knot-resolver (https://www.knot-resolver.cz - caching recursive dns resolver)
+- ko (https://github.com/ko-build/ko and https://ko.build - small go containers)
 - kramdown (markdown, in ruby - https://github.com/gettalong/kramdown)
 - ksh-openbsd (https://github.com/levaidaniel/ksh-openbsd - another ksh port)
+- kubevirt (https://github.com/kubevirt/kubevirt and https://kubevirt.io - k8s vm management)
+  - libvirtd?
 - kvrocks (https://github.com/apache/kvrocks and https://kvrocks.apache.org - redis-alike, proto compat, c++)
 - larn (short roguelike https://en.wikipedia.org/wiki/Larn_(video_game) - maintained/modern https://github.com/atsb/RL_M)
 - ldd
@@ -1030,6 +1065,7 @@ wc -l /tmp/astbuild.out
 - openadk (https://openadk.org/ and https://github.com/wbx-github/openadk - embedded system toolchain and image creation)
 - openbao (https://github.com/openbao/openbao and https://openbao.org - open source vault fork)
 - openbsd-libz (https://github.com/ataraxialinux/openbsd-libz)
+- openeverest (https://github.com/openeverest/openeverest and https://openeverest.io - db, storage on k8s)
 - opengit (https://github.com/khanzf/opengit)
   - original gist: https://gist.github.com/ryanwoodsmall/2cbce4664f13b95ec7b0385fcee0b957
   - bmake, libbsd, libmd, zlib, pkgconfig, fetchfreebsd{,libressl}, openssl/libressl
@@ -1052,6 +1088,7 @@ wc -l /tmp/astbuild.out
 - opentofu (https://github.com/opentofu/opentofu and https://opentofu.org - open source terraform fork)
 - openvi (https://github.com/johnsonjh/OpenVi - portable openbsd vi)
 - opkg-utils (https://git.yoctoproject.org/opkg-utils - package build, etc.)
+- oras (https://github.com/oras-project/oras and https://oras.land - oci registry as storage)
 - orbitron (https://github.com/xyproto/orbiton - vt100 IDE in go)
 - p11-kit (https://p11-glue.github.io/p11-glue/p11-kit.html)
   - probably not...
@@ -1074,6 +1111,9 @@ wc -l /tmp/astbuild.out
 - plan9port-extras (https://github.com/0intro/plan9port-extra - mothra, pq/ev/dispatch)
 - planck (clojurescript repl, https://github.com/planck-repl/planck)
 - pocketlang (https://github.com/ThakeeNathees/pocketlang and https://thakeenathees.github.io/pocketlang/)
+- podman (https://github.com/podman-container-tools/podman and https://podman.io - oci containers)
+  - buildah (https://github.com/podman-container-tools/buildah and https://buildah.io - oci container builder)
+  - skopeo (https://github.com/podman-container-tools/skopeo - remote tool/container registry/...)
 - poke (http://www.jemarch.net/poke.html - gnu binary data editor/language)
 - posixtestsuite (http://posixtest.sourceforge.net/ - old open posix test suite)
 - premake (https://github.com/premake/premake-core and https://premake.github.io/ - lua build tool, brotli supports it?)
@@ -1134,6 +1174,7 @@ wc -l /tmp/astbuild.out
 - rover (https://lecram.github.io/p/rover)
 - rpcbind (https://sourceforge.net/projects/rpcbind/ and http://git.linux-nfs.org/?p=steved/rpcbind.git;a=summary)
 - rqlite (https://github.com/rqlite/gorqlite and https://rqlite.io - distributed db built on sqlite, go)
+- runme (https://github.com/runmedev/runme and https://runme.dev - devops notebooks, vs code, standalone, etc.)
 - rust (https://www.rust-lang.org/)
   - bootstrap? (https://guix.gnu.org/blog/2018/bootstrapping-rust/ - guix!)
   - dozer (https://codeberg.org/notgull/dozer - wip rust compiler in c)
@@ -1230,6 +1271,9 @@ wc -l /tmp/astbuild.out
   - zsh
 - shellcheck (https://www.shellcheck.net/ and https://github.com/koalaman/shellcheck - haskell)
 - shini (https://github.com/wallyhall/shini - ini parser in shell)
+- shipwright (https://shipwright.io - build container images on k8s)
+  - https://github.com/shipwright-io/cli
+  - https://github.com/shipwright-io/build
 - shit (https://git.sr.ht/~sircmpwn/shit - shell git???)
 - shuffle (http://savannah.nongnu.org/projects/shuffle/)
 - signify (https://github.com/aperezdc/signify - standalone openbsd signify)
@@ -1275,6 +1319,8 @@ wc -l /tmp/astbuild.out
 - sshuttle (https://github.com/sshuttle/sshuttle)
 - sslwrap (http://www.rickk.com/sslwrap/ way old)
 - st (https://github.com/fabiensanglard/st - command space-time explorer, track memory/threads/etc. from cli: https://fabiensanglard.net/st/index.html)
+- stacker (https://github.com/project-stacker/stacker and https://stackerbuild.io/ - oci container builder)
+  - zot (https://github.com/project-zot/zot and https://zotregistry.dev - oci container registry)
 - starlark-go (https://github.com/google/starlark-go - starlark, python-like configuration language in go w/interpreter)
 - subversion / svn
   - needs apr/apr-util (easy) and serf (uses scons, needs fiddling)
@@ -1363,14 +1409,18 @@ wc -l /tmp/astbuild.out
 - uniso (from alpine https://github.com/alpinelinux/alpine-conf/blob/master/uniso.c)
 - up (https://github.com/akavel/up - ultimate plumber, a pipe explorer in go)
 - upx (https://github.com/upx/upx)
+- urunc (https://github.com/urunc-dev/urunc and https://urunc.io - sandboxed containers)
+  - unikraft (https://github.com/unikraft/unikraft and https://unikraft.org - unikernel)
 - usbutils (https://github.com/gregkh/usbutils)
 - usql (https://github.com/xo/usql - universal sql client in go)
 - utalk (http://utalk.ourproject.org/)
 - uwebsockets (https://github.com/uNetworking/uWebSockets - c++ lib that supports openssl/wolfssl)
 - vcluster (https://github.com/loft-sh/vcluster and https://www.vcluster.com - k8s inside a k8s namespace, cluster virtualization)
 - vde (virtual distributed ethernet, https://github.com/virtualsquare/vde-2)
+- velero (https://velero.io and https://github.com/velero-io/velero - k8s cluster resource, volume, etc. migrations and backups)
 - vera / vera++ (bitbucket? github?)
 - vifm (https://github.com/vifm/vifm)
+- virtual-kubelet (https://github.com/virtual-kubelet/virtual-kubelet and https://virtual-kubelet.io - link other providers to k8s)
 - vpnc
   - **vpnc-script** needs to ignore unknown "via ??? ???" output from ```ip route```
   - **config.c** needs proper **vpnc-script** and **default.conf** paths
@@ -1381,6 +1431,7 @@ wc -l /tmp/astbuild.out
   - binaryen (https://github.com/WebAssembly/binaryen - includes `wasm2js` tool to run wasm on top of javascript)
   - chicory (https://github.com/dylibso/chicory - native jvm webassembly runtime!!!)
   - cowasm (https://github.com/sagemathinc/cowasm - collaborative webassembly, shell, in zig, with python, unix ports, etc.!)
+  - endive (https://github.com/bytecodealliance/endive - jvm wasm runtime, fork of chicory)
   - lucet (https://github.com/bytecodealliance/lucet)
   - polywasm (https://github.com/evanw/polywasm - a polyfill for running/converting .wasm to javascript...)
   - posish (https://github.com/bytecodealliance/posish)
@@ -1433,6 +1484,10 @@ wc -l /tmp/astbuild.out
     - bzcat, cbor-to-json, crc32, json-to-cbor, jsonptr, etc.
 - xe (https://github.com/leahneukirchen/xe)
 - xq (https://github.com/jeffbr13/xq)
+- xregistry (https://xregistry.io/)
+  - server (https://github.com/xregistry/server)
+  - xrproxy (https://github.com/xregistry/xrprox - npm, pypi, oci, etc.)
+  - viewer (https://github.com/xregistry/viewer - r/o web interface)
 - xserver-sixel (https://github.com/saitoha/xserver-sixel)
 - yaml-cli (https://github.com/OpenIPC/yaml-cli - r/w mini yaml filter/editing tool)
 - yggdrasil (https://github.com/yggdrasil-network/yggdrasil-go - opportunistic ipv6 mesh network in go)
