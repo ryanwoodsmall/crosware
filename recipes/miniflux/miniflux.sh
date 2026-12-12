@@ -3,11 +3,11 @@
 # XXX - test with h2 postgres compat
 #
 rname="miniflux"
-rver="2.3.5"
+rver="2.3.6"
 rdir="v2-${rver}"
 rfile="${rver}.tar.gz"
 rurl="https://github.com/miniflux/v2/archive/refs/tags/${rfile}"
-rsha256="1cd7bf4b2cf4a366271ee6cfa5994de3337fb13dc934d0eaf02e4b67839828d2"
+rsha256="b1d3d1d800402cfe2d9d2d20a037d6c7ff16301f747c0a117f3f12008d71eefc"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
