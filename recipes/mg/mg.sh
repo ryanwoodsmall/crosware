@@ -1,9 +1,9 @@
 rname="mg"
-rver="4.6"
+rver="4.7"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://github.com/troglobit/mg/releases/download/v${rver}/${rfile}"
-rsha256="8709ed50c7df9c012ed2440274b6173b26e3141a8ecd3dc2635248f33b9e5df8"
+rsha256="c8a38ad43a260874a3b5471963253e1a4dbdaf251e71ff451bc1fef000d1166c"
 rreqs="make ncurses"
 
 . "${cwrecipe}/common.sh"
