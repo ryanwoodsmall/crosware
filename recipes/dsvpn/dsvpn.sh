@@ -1,9 +1,9 @@
 rname="dsvpn"
-rver="0.1.5"
+rver="1.0.0"
 rdir="${rname}-${rver}"
 rfile="${rver}.tar.gz"
 rurl="https://github.com/jedisct1/${rname}/archive/refs/tags/${rfile}"
-rsha256="53c9ff2518acea188926a4f10d38929da7b61b6770d6ec00f73a4c82ff918c5e"
+rsha256="fd1b1e2cd95745af54e3cfd62825ce73a5e1223de84cd7abc170401e89eee0ff"
 rreqs="bootstrapmake"
 
 . "${cwrecipe}/common.sh"
