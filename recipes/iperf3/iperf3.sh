@@ -1,11 +1,11 @@
 rname="iperf3"
-rver="3.22"
+rver="3.22.1"
 rdir="iperf-${rver}"
 #rfile="${rdir}.tar.gz"
 #rurl="https://github.com/esnet/iperf/releases/download/${rver}/${rfile}"
 rfile="${rver}.tar.gz"
 rurl="https://github.com/esnet/iperf/archive/refs/tags/${rfile}"
-rsha256="4dc1bc31ef4a4018973a6f543a3229fab020b20b26229bc7a40ed6779e367699"
+rsha256="3551bec8ccd166f90404809dd962a62549fada39d98425921887ee13f0ed201c"
 rreqs="make openssl configgit zlib"
 
 . "${cwrecipe}/common.sh"
