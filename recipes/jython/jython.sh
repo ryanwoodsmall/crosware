@@ -1,10 +1,10 @@
+#
+# XXX - works in container, not on aarch64 debian 13 (pi os? java diffs? newer musl?)
+#
 rname="jython"
-#rver="2.7.4"
 rver="2.7.5"
 rdir="${rname}-${rver}"
 rfile="${rname}-installer-${rver}.jar"
-#rurl="https://repo.maven.apache.org/maven2/org/python/jython-installer/${rver}/${rfile}"
-#rsha256="6001f0741ed5f4a474e5c5861bcccf38dc65819e25d46a258cbc0278394a070b"
 rurl="https://github.com/jython/jython/releases/download/v${rver}/${rfile}"
 rsha256="71e83782279f61ab03d0b498921093b8e1ae7e2e450206dba614c7cd34c2d340"
 rprof="${cwetcprofd}/zz_${rname}.sh"
