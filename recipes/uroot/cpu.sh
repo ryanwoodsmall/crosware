@@ -1,9 +1,9 @@
 rname="cpu"
-rver="0.1.0"
+rver="0.2.0"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/u-root/cpu/archive/refs/tags/${rfile}"
-rsha256="22e358401ed321c61bfce955f0952d815e9b979ec3d1b863e64ee83b633f1f24"
+rsha256="61d71e55c36a1c964ad900adf58634e924572679d64cbb73e041f76afaf38a53"
 rreqs="go cacertificates"
 
 . "${cwrecipe}/common.sh"

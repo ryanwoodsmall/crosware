@@ -1,6 +1,7 @@
 #
 # XXX - this should be a git hash probably?
-# XXX - unbundle gobusybox?
+# XXX - unbundle elvish
+# XXX - unbundle gobusybox
 # XXX - docker? containerd? ghostunnel, minio/mc, rclone, wireguard, nebula, 9p client, ssh client/server, caddy, ...
 # XXX - more... age, awk replacement, etcd, dasel, gron, jj, jq, miller, minio + mc, sed replacement, toml, webhook, yj, yq
 # XXX - lima, colima, incus, postman, buildah, skopeo, ...
@@ -9,7 +10,7 @@
 #
 rname="uroot"
 rurootver="0.16.0"
-rgobusyboxver="0.5.0"
+rgobusyboxver="0.6.0"
 rmkuimagever="0.2.0"
 relvishver="26a8bd5c4ee1eb5c0a2d53578d0368de2b8b3274"
 rver="${rurootver}_${rgobusyboxver}_${rmkuimagever}_${relvishver}_$(cwver_cpu)_$(cwver_p9ufs)"
@@ -34,7 +35,7 @@ function cwfetch_${rname}() {
   cwfetchcheck \
     \"https://github.com/u-root/gobusybox/archive/refs/tags/v${rgobusyboxver}.tar.gz\" \
     \"${cwdl}/${rname}/gobusybox/v${rgobusyboxver}.tar.gz\" \
-    \"00578d62781e5fc5ae9776786cd5acd3f280063c8a52792d18ff17bc086cc317\"
+    \"8ce1a6ef5ace53441a7fc4b6919ffdbf41dfb08ac4d7ed1927388424d3ccb02f\"
   cwfetchcheck \
     \"https://github.com/u-root/mkuimage/archive/refs/tags/v${rmkuimagever}.tar.gz\" \
     \"${cwdl}/${rname}/mkuimage/v${rmkuimagever}.tar.gz\" \
@@ -116,7 +117,7 @@ function cwmake_${rname}() {
     \$(cwbdir_${rname})/bin/makebb -o \$(cwbdir_${rname})/bin/bb \
       \${PWD}/cmds/*/*/ \
       \${PWD}/mkuimage-${rmkuimagever}/cmd/mkuimage/ \
-      \${PWD}/gobusybox-${rgobusyboxver}/src/cmd/{goanywhere,makebb}/ \
+      \${PWD}/gobusybox-${rgobusyboxver}/src/cmd/{gencmddeps,goanywhere,makebb}/ \
       \${PWD}/elvish-${relvishver}/cmd/{elvish,elvmdfmt}/ \
       \${PWD}/cpu-\$(cwver_cpu)/cmds/{cpu{,d},decpu}/ \
       \${PWD}/p9-\$(cwver_p9ufs)/cmd/p9ufs/
