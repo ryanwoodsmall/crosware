@@ -19,11 +19,11 @@
 #
 rp="minimal"
 rname="elinks"
-rver="0.20.0"
+rver="0.20.1"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.xz"
 rurl="https://github.com/rkd77/elinks/releases/download/v${rver}/${rfile}"
-rsha256="75af7ba88af99ff5069ec7b4b7a3241d5920f4089764c7297cff3c8484a9e33f"
+rsha256="5e12f62622f4817bc91e8562c73f06435997294ec7924230e873d9058e3d8800"
 rreqs="elinks${rp}"
 
 . "${cwrecipe}/common.sh"
