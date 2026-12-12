@@ -1,9 +1,9 @@
 rname="libffi"
-rver="3.8.0"
+rver="3.8.3"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://github.com/libffi/libffi/releases/download/v${rver}/${rfile}"
-rsha256="7da3e2d9a171eb0a038f592ecad3ff2bb2550f3496d87b3b29ad0cf4430c0db4"
+rsha256="ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2"
 rreqs="make configgit"
 
 . "${cwrecipe}/common.sh"
