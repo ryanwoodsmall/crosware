@@ -12,7 +12,7 @@ rdir="${rname}-${rver}"
 #rurl="https://github.com/midipix-project/slibtool/archive/refs/tags/${rfile}"
 rfile="${rdir}.tar.gz"
 #rurl="https://dl.foss21.org/slibtool/${rfile}"
-rurl="https://github.com/ryanwoodsmall/crosware-source-mirror/raw/master/bmake/${rfile}"
+rurl="https://github.com/ryanwoodsmall/crosware-source-mirror/raw/master/slibtool/${rfile}"
 rsha256="bad9e038f3a490568135845631dff6b0ba5861d9d9cd558b84cd58504131b184"
 rreqs="make m4"
 
