@@ -2,11 +2,11 @@
 # XXX - hard-coded rver for go ldflags
 #
 rname="dasel"
-rver="3.11.2"
+rver="3.12.1"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/TomWright/dasel/archive/refs/tags/${rfile}"
-rsha256="5471fe33b28c98efed2b1a13431ed24097785f56a24dc9fb15e37b1e266446e1"
+rsha256="3f0357137f49afa6239a153082491042f8b196023b6c726bd496f7f45ce62402"
 rreqs="go cacertificates"
 
 . "${cwrecipe}/common.sh"
