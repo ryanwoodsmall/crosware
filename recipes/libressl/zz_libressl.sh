@@ -7,7 +7,7 @@
 # XXX - need to figure out ${cwtop}/etc/libressl{,##} situation
 #
 rname="libressl"
-rsv="43"
+rsv="44"
 rlp="${rname}${rsv}"
 rver="$(cwver_${rlp})"
 rdir="$(cwdir_${rlp})"
