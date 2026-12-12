@@ -1,9 +1,9 @@
 rname="lima"
-rver="2.3.0"
+rver="2.3.1"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/lima-vm/lima/archive/refs/tags/${rfile}"
-rsha256="436ace830cb3e8fa512e0157a220bd8d6f826aef789c3f26d2984f0ea1e3c2ea"
+rsha256="5749c82356f6e6daedd1490b56ec74351df724789ba81c80eaee5b2e0e96bb99"
 rreqs="go bootstrapmake"
 
 . "${cwrecipe}/common.sh"
