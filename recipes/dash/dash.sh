@@ -1,9 +1,9 @@
 rname="dash"
-rver="0.5.13.5"
+rver="0.5.13.6"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="http://gondor.apana.org.au/~herbert/dash/files/${rfile}"
-rsha256="40090101a2a491f13e901d3d48e90414f26634628b9bfff35ff540363c227a7d"
+rsha256="26aac476f476cef391c600cb064417d82a5465d8fc7c4fd56158c276e86538c1"
 rreqs="make netbsdcurses libeditnetbsdcurses byacc"
 
 . "${cwrecipe}/common.sh"
