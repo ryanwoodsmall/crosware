@@ -48,7 +48,7 @@ function cwfetch_${rname}() {
   kubeprogs+=' kubectl-convert '
   kubeprogs+=' kubelet '
   kubeprogs+=' mounter '
-  if [[ \${a} =~ 386 ]] ; then kubeprogs='kubectl kubectl-convert' ; fi
+  if [[ \${a} == 386 ]] || [[ \${a} == arm ]] ; then kubeprogs='kubectl kubectl-convert' ; fi
   for k in \${kubeprogs} ; do
     u=\"${rurl}/v\$(cwver_${rname})/bin/linux/\${a}/\${k}\"
     f=\"${cwdl}/${rname}/\$(cwver_${rname})/\${a}/\${k}\"
