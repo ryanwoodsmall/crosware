@@ -5,11 +5,11 @@
 #
 
 rname="hitch"
-rver="1.8.0"
+rver="1.8.1"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://hitch-tls.org/source/${rfile}"
-rsha256="dfc99484bc7ffea27a3169e84d6c217988eda47b208ab2e5524dc2a5dd158f4e"
+rsha256="d643212fd708dae2391089e5ad27415eb134de58b5ee9967348078e3ecb01196"
 rreqs="make openssl libev pkgconfig zlib"
 
 . "${cwrecipe}/common.sh"
@@ -17,7 +17,7 @@ rreqs="make openssl libev pkgconfig zlib"
 eval "
 function cwconfigure_${rname}() {
   pushd \"\$(cwbdir_${rname})\" &>/dev/null
-  ./configure ${cwconfigureprefix} ${cwconfigurelibopts} ${rconfigureopts} ${rcommonopts} \
+  ./configure ${cwconfigureprefix} ${rconfigureopts} ${rcommonopts} \
     --enable-tcp-fastopen \
       CPPFLAGS=\"\$(echo -I${cwsw}/{${rreqs// /,}}/current/include)\" \
       LDFLAGS=\"\$(echo -L${cwsw}/{${rreqs// /,}}/current/lib) -static -s\" \
