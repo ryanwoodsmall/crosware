@@ -3,11 +3,11 @@
 # XXX - not sure if this was ai or humans and i don't care
 #
 rname="lz4"
-rver="1.11.0"
+rver="1.11.1"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/lz4/lz4/archive/${rfile}"
-rsha256="247e5fa64da5f7b75ee3dd3bed484076396c9ebe8254d9ccf693eb62800c5e26"
+rsha256="683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7"
 rreqs="make"
 
 . "${cwrecipe}/common.sh"
