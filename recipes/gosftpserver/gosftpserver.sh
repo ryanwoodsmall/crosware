@@ -1,9 +1,9 @@
 rname="gosftpserver"
-rver="1.13.12"
+rver="1.13.13"
 rdir="sftp-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/pkg/sftp/archive/refs/tags/${rfile}"
-rsha256="a858efc6153178ec5eac1f03ff1e9cbbddfe6238c2d80afcc99f9e77156022a8"
+rsha256="eb1c0a32de00e2ac7e48e6cfcc35e246036719c8d2a2d6d56966b9d1d50fdbc1"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
