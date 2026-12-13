@@ -207,6 +207,7 @@ wc -l /tmp/astbuild.out
   - nwcc (http://nwcc.sourceforge.net/ - c89 compiler)
   - plan9-cc (https://github.com/huangguiyang/plan9-cc)
   - qbe (https://c9x.me/compile/)
+    - users: https://c9x.me/compile/users.html
   - scc (http://www.simple-cc.org/)
   - simplecpp (https://github.com/danmar/simplecpp)
   - tendra (https://bitbucket.org/asmodai/tendra/src/default/ https://en.wikipedia.org/wiki/TenDRA_Compiler)
