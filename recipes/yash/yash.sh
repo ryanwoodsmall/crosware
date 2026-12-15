@@ -2,11 +2,11 @@
 # XXX - minimal termcap variant? doesn't seem to work, looking for tinfo/terminfo/curses/ncurses{,w}
 #
 rname="yash"
-rver="2.61"
+rver="2.62"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://github.com/magicant/yash/releases/download/${rver}/${rfile}"
-rsha256="e2429ab497f1e7e3984ba9ac5fdf54a9ec0a0e42d8c82a85aac44bf3c06e3ae0"
+rsha256="4ee4871dd041fe73e269351d68c1fccecfc892d99ef125473c30335f6df0d3ee"
 rreqs="make netbsdcurses libeditnetbsdcurses"
 
 . "${cwrecipe}/common.sh"
