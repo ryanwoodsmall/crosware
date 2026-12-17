@@ -4,11 +4,11 @@
 # XXX - lots of useful stuff in the _examples/ directory!!!
 #
 rname="gogit"
-rver="5.19.4"
+rver="5.19.5"
 rdir="go-git-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/go-git/go-git/archive/refs/tags/${rfile}"
-rsha256="7d9a3f7250daa53c81e2630ad808738ee6f0a9a3039efa69159306c41e6fd6a1"
+rsha256="5f1f925fd2a86e4893d7c521481f60251cb98ae830e6d8b91191242810b6ed3f"
 rreqs="go"
 rprof="${cwetcprofd}/zz_${rname}.sh"
 
