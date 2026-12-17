@@ -4,11 +4,11 @@
 # XXX - vim integration files???
 #
 rname="miller6"
-rver="6.22.0"
+rver="6.24.0"
 rdir="${rname%6}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/johnkerl/miller/archive/refs/tags/${rfile}"
-rsha256="a3cec3b8bf74f1e6eddb708d6ae768e6ec70f10e345980de42cbc24df15f0c70"
+rsha256="e9ace8bc040a8e560899867b2b7d18023e3281c9d442de6583a75130adbfd776"
 rreqs="bootstrapmake go"
 
 . "${cwrecipe}/common.sh"
