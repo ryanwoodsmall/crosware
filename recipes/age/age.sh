@@ -1,9 +1,9 @@
 rname="age"
-rver="1.3.2"
+rver="1.4.0"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/FiloSottile/${rname}/archive/refs/tags/${rfile}"
-rsha256="b07c28c6c4bdafa272073a310b75bc22c49da8904585a89c30e5ca4233e63843"
+rsha256="9f0d15f26b5cc6c8f5770ba7442c3d42196eb8a10f9ac136c8dae06408a74a72"
 rreqs="go cacertificates"
 
 . "${cwrecipe}/common.sh"
@@ -23,6 +23,7 @@ eval "
 function cwmake_${rname}() {
   pushd \"\$(cwbdir_${rname})\" &>/dev/null
   (
+    cwfuncecho 'building ${rname}'
     : \${GOCACHE=\"\$(cwbdir_${rname})/gocache\"}
     : \${GOMODCACHE=\"\$(cwbdir_${rname})/gomodcache\"}
     mkdir -p build
@@ -33,7 +34,7 @@ function cwmake_${rname}() {
         GOCACHE=\"\${GOCACHE}\" \
         GOMODCACHE=\"\${GOMODCACHE}\" \
         PATH=\"${cwsw}/go/current/bin:\${PATH}\" \
-          go build -x -ldflags '-s -w -extldflags \"-s -static\"' -o build/ \"\$(cwbdir_${rname})/cmd/\${p}\"
+          go build -ldflags '-s -w -extldflags \"-s -static\"' -o build/ \"\$(cwbdir_${rname})/cmd/\${p}\"
     done
     unset p
     chmod -R u+rw . || true
