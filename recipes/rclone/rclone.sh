@@ -4,11 +4,11 @@
 # XXX - ugh, ugh
 #
 rname="rclone"
-rver="1.76.0"
+rver="1.76.1"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/rclone/rclone/archive/refs/tags/${rfile}"
-rsha256="8cb7e5d576fe9a3aef8b1a0785e2ffc6c1953f8ed109f42000b0b86718f6628b"
+rsha256="5fc4291ed3323bf39ea073b030b02afecf0b016d9e465b66d59f03781877cdaf"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
