@@ -3,12 +3,12 @@
 # XXX - ugh
 #
 rname="bmake"
-rver="20260912"
+rver="20261212"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 #rurl="http://www.crufty.net/ftp/pub/sjg/${rfile}"
 rurl="https://github.com/ryanwoodsmall/crosware-source-mirror/raw/master/${rname}/${rfile}"
-rsha256="b6bd32964cbe451be2838822c9d200b7c7e76a2a5947c03feb71dc6bd72988bd"
+rsha256="a28f0b96120463a00cc6760a9d7b3bda312ba7ef7bf94d745d01ede6e7477bb9"
 rreqs=""
 rbdir="${cwbuild}/${rdir}/build"
 rprof="${cwetcprofd}/zz_${rname}.sh"
