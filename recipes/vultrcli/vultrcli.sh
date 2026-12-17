@@ -1,9 +1,9 @@
 rname="vultrcli"
-rver="3.11.0"
+rver="3.12.0"
 rdir="vultr-cli-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/vultr/vultr-cli/archive/refs/tags/${rfile}"
-rsha256="e29be650393530c424ea301b6d39092d2daceaa8059a4096bcfa3bbd54828fe2"
+rsha256="de56ebe5d5b33a43e3199449e48d2f86910d183e1c61fb77bb924280552fb9a1"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
