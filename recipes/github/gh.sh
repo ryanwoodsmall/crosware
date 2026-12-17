@@ -1,9 +1,9 @@
 rname="gh"
-rver="2.103.3"
+rver="2.108.0"
 rdir="cli-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/cli/cli/archive/refs/tags/${rfile}"
-rsha256="bb148138a3a2fe023e57c78042fe3b42fc09171c0e8fff4cf983b227b7a2eade"
+rsha256="930990fcedc2df8f434a0552c84619465bae4934713c04a5dc8286e5027d7b99"
 rreqs="go bootstrapmake"
 
 if ! command -v git &>/dev/null ; then
