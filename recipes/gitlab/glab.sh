@@ -1,9 +1,9 @@
 rname="glab"
-rver="1.128.0"
+rver="1.140.0"
 rdir="cli-v${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://gitlab.com/gitlab-org/cli/-/archive/v${rver}/${rfile}"
-rsha256="d6cfdecd3e85add205fa6dea20fb61956aecab9dd1bc68b62994c0f54b127399"
+rsha256="63302c9eff7f62007bf453e2d5245e275bd418f0e80d52072164d1fb7cdb8251"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
