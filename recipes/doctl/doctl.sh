@@ -1,9 +1,9 @@
 rname="doctl"
-rver="2.3.0"
+rver="2.19.0"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/digitalocean/doctl/archive/refs/tags/${rfile}"
-rsha256="047e710bb085c71e9c16655faffd05884718bb0551797e9f827e686e1f2d0675"
+rsha256="4e8e21a7705d2f193dd6235d83fa2bc449057e04769f6076546e1c174a75ceb3"
 
 rreqs="go"
 
