@@ -12,11 +12,11 @@
 #   make[3]: *** [Makefile:814: ssl_verify_openssl.o] Error 1
 #
 rname="openvpn"
-rver="2.6.23"
+rver="2.6.24"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://swupdate.openvpn.org/community/releases/${rfile}"
-rsha256="4041c709162bec1325abf5aa8cf27a255cc477c634b15ee310411c701fc40a96"
+rsha256="159bd402bac1dfba4aafb021bf788be6a18b2238d1214d60fdc6713a72cf1f32"
 rreqs="make openssl zlib lzo lz4 pkgconfig libcapng"
 
 . "${cwrecipe}/common.sh"
