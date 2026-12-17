@@ -1,9 +1,9 @@
 rname="jfrogcli"
-rver="2.131.0"
+rver="2.138.0"
 rdir="jfrog-cli-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/jfrog/jfrog-cli/archive/refs/tags/${rfile}"
-rsha256="dc3b50494a024cff8ed6f52007dc0b3dc939a640bb34dffb58f704728d1491a5"
+rsha256="c221d5f066dac8df6047622a14fec353ec906b6609c09534f4f7d70758adcc3b"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
