@@ -1,9 +1,9 @@
 rname="gojq"
-rver="0.12.20"
+rver="0.12.21"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/itchyny/${rname}/archive/refs/tags/${rfile}"
-rsha256="7a52db203c779c88eea3ad70d6e7f10daac804e0def4198a5766a41bf6f00141"
+rsha256="a867aec5957afdad75ced4df88fdd0579e820fd1220d55cfc1b247238d18e338"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
