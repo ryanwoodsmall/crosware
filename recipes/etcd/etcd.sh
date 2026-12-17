@@ -1,9 +1,9 @@
 rname="etcd"
-rver="3.7.4"
+rver="3.7.5"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/etcd-io/etcd/archive/refs/tags/${rfile}"
-rsha256="b0282ec3148c7cb379ac345efd92d7bc06888f656e6f0902c75918a65d796a76"
+rsha256="72b30c41368ccc58560e7daee3069becdfad57c1923c85a1025d79bf424ef60f"
 rreqs="go"
 
 . "${cwrecipe}/common.sh"
