@@ -2,12 +2,12 @@
 # XXX - https://www.rutschle.net/tech/sslh/ unreachable on 20260607
 #
 rname="sslh"
-rver="2.3.1"
-rdir="${rname}-v${rver}"
+rver="2.3.2"
+rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 #rurl="https://www.rutschle.net/tech/sslh/${rfile}"
 rurl="https://github.com/ryanwoodsmall/crosware-source-mirror/raw/master/${rname}/${rfile}"
-rsha256="51a5516ec5cb01823633b4d8cacdeee4efa0c56ef620d1c996d4f52ca51a601b"
+rsha256="4ff4d43e8c30334185047c781d7befc6165d40c516f218991522b2184e5a8061"
 rreqs="make pcre2 libconfig libcap libbsd pkgconfig libev libproxyprotocol"
 
 . "${cwrecipe}/common.sh"
