@@ -1,9 +1,9 @@
 rname="pcre2"
-rver="10.49"
+rver="10.50"
 rdir="${rname}-${rver}"
 rfile="${rdir}.tar.gz"
 rurl="https://github.com/PCRE2Project/${rname}/releases/download/${rname}-${rver}/${rfile}"
-rsha256="929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae"
+rsha256="6b82c13aec938cc8187e31d067277160ebd2262524c3ecd2dbf392511d623e4d"
 rreqs="make zlib bzip2"
 
 . "${cwrecipe}/common.sh"
