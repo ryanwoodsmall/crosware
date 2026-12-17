@@ -30,11 +30,11 @@
 # XXX - build with mage???
 #
 rname="ghostunnel"
-rver="1.11.5"
+rver="1.12.0"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/${rname}/${rname}/archive/refs/tags/${rfile}"
-rsha256="4e422caf02e8fc2082f749f56b37dd64133da0e288cebdfdde52be8537ead69a"
+rsha256="10689c101dcbfc2acafac87754aa3fabfdc10ae68db97689826690ce4396b391"
 rreqs="go cacertificates bootstrapmake"
 
 . "${cwrecipe}/common.sh"
