@@ -3,11 +3,11 @@
 # XXX - if this doesn't match what we have stored, should indicate an update
 #
 rname="caextract"
-rver="2026-11-05"
+rver="2026-12-03"
 rdir="${rname}-${rver}"
 rfile="cacert-${rver}.pem"
 rurl="https://curl.se/ca/${rfile}"
-rsha256="427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285"
+rsha256="e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12"
 rreqs=""
 
 . "${cwrecipe}/common.sh"
