@@ -349,7 +349,7 @@ zulu_jdk_arch["riscv64"]="none"
 
 # zulu jdk version map
 declare -A zulu_jdk_ver
-zulu_jdk_ver_base="11.86.21-ca-jdk11.0.30"
+zulu_jdk_ver_base="11.92.201-ca-jdk11.0.33.1"
 zulu_jdk_ver["aarch64"]="${zulu_jdk_ver_base}"
 zulu_jdk_ver["armv6l"]="${zulu_jdk_ver_base}"
 zulu_jdk_ver["armv7l"]="${zulu_jdk_ver['armv6l']}"
@@ -361,12 +361,12 @@ zulu_ver="${zulu_jdk_ver[${uarch}]}"
 
 # zulu jdk file sha256sum
 declare -A zulu_jdk_sha256sum
-zulu_jdk_sha256sum["aarch64"]="dd1ca3e89ba93cf43fa966503e2a91aeed658fa726acccb37775f5668f1ec8b7"
-zulu_jdk_sha256sum["armv6l"]="6d375d9ba2e7bec1f818b06a2fdbf7aeca38c0d4538d726e49cdcbce9ed50f53"
+zulu_jdk_sha256sum["armv6l"]="6fd8b18f22825f32d7d8545b9a553cf192010ae89fac7f3398635be48c3299ee"
 zulu_jdk_sha256sum["armv7l"]="${zulu_jdk_sha256sum['armv6l']}"
 zulu_jdk_sha256sum["armv8l"]="${zulu_jdk_sha256sum['armv6l']}"
-zulu_jdk_sha256sum["i686"]="0f7fa817cbced51cdd75a0e76c7fe44ca2391a294fe936e673eee6400ac6f686"
-zulu_jdk_sha256sum["x86_64"]="88175af4f67ccd51a0bd0b461af11e83511cd7b38bbe79259c0a545431bf636b"
+zulu_jdk_sha256sum["aarch64"]="b348c48a53d9f96f0968a20d8c4d65a29a23c36c16461622aa3e18f6db8df772"
+zulu_jdk_sha256sum["i686"]="3dfa61633d49a615c8815fae28bcba4e1bfe6d747a0d080681a52432126bcc83"
+zulu_jdk_sha256sum["x86_64"]="9394707fa2ede9929cee172bc0ac5b7cfe9f6af35e5768bf974515a3faa39c67"
 zulu_jdk_sha256sum["riscv64"]="none"
 
 # zulu directory, file, and url map

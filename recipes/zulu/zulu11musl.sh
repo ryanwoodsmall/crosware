@@ -1,10 +1,10 @@
-rver="11.92.109-ca-jdk11.0.33"
+rver="11.92.201-ca-jdk11.0.33.1"
 mver="${rver%%.*}"
 rname="zulu${mver}musl"
-rsha256="2946c47ac9aab714e58d9bacdf89cbcb8d8954d5fb7e3e91eb9a42b3d0f8ee2b"
+rsha256="07b8b55379f7f0f473696aa89d6faed4445569519e70986df895bc42c7c41847"
 if [[ ${karch} =~ aarch64 ]] ; then
   rdir="zulu${rver}-linux_musl_aarch64"
-  rsha256="94f1094f921c30a7176f9e72fc950add3e6bf0b34d41177e78443acfceb40b2a"
+  rsha256="da280ab91813852aede2cc6235ec3a334a73a7b6c2bfa293635b7dc7e30f6514"
 fi
 
 . "${cwrecipe}/${rname%${mver}musl}/${rname//${mver}musl/musl}.sh.common"
