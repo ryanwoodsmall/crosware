@@ -2,11 +2,11 @@
 # XXX - disable mouse? ugh
 #
 rname="vim"
-rver="9.2.1545"
+rver="9.2.1571"
 rdir="${rname}-${rver}"
 rfile="v${rver}.tar.gz"
 rurl="https://github.com/${rname}/${rname}/archive/${rfile}"
-rsha256="a67365aaa9442e071b50e2d94524b5eddc35bdff8d7ddeebf3137e84b17dd7b9"
+rsha256="37a3c9319e7db8509c7862581f346f3cddbfdf6c5312b2958055070b59b39ef8"
 rreqs="make ncurses lua gettexttiny attr acl libsodium"
 
 . "${cwrecipe}/common.sh"
